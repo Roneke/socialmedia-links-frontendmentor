@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(0, 0%, 8%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  width: 300px;
+  max-width: 100%;
+  border-radius: 12px;
+  background-color: hsl(0, 0%, 12%);
+  padding: 25px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.avatar {
+  border-radius: 100%;
+  width: 100px;
+  height: 100px;
+  /* display: block;
+  margin: auto; */
+  margin-bottom: 20px;
+}
+
+.profile-text h2 {
+  color: hsl(0, 0%, 100%);
+  letter-spacing: 0.5px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.profile-text .location {
+  color: hsl(75, 94%, 57%);
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.profile-text .bio {
+  color: hsl(0, 0%, 100%);
+  font-size: 14px;
+}
+
+p {
+  font-family: "inter";
+
+  margin-bottom: 25px;
+}
+
+.links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* spacing between buttons */
+  width: 100%;
+}
+
+.links a {
+  background-color: hsl(0, 0%, 20%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: hsl(0, 0%, 100%);
+  text-decoration: none;
+  padding: 0.7rem;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  width: 100%;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.links a:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+}
